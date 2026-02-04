@@ -1,0 +1,61 @@
+DNS Record Enumeration Tool (Python)
+Overview
+
+This project is a Python-based DNS enumeration tool that queries and collects multiple DNS record types for a given domain.
+It is useful for network reconnaissance, OSINT, and basic security assessments, where understanding DNS configuration is essential.
+
+The script resolves common DNS records and stores the output in a file for further analysis.
+
+
+Features
+
+
+Resolves multiple DNS record types:
+
+A (IPv4)
+
+AAAA (IPv6)
+
+NS (Name Servers)
+
+CNAME (Canonical Name)
+
+MX (Mail Exchange)
+
+TXT (Text records)
+
+
+Uses dnspython for reliable DNS resolution
+
+Appends results to an output file
+
+Simple, readable, and extensible design
+
+
+Usage
+
+Run the script:
+
+python dns_enum.py
+
+
+Example input:
+
+enter a domain: google.com
+
+Sample Output
+A target record for google.com:
+A:142.250.68.206
+
+NS target record for google.com:
+NS:ns1.google.com.
+
+MX target record for google.com:
+MX:10 smtp.google.com.
+
+
+Output file location:
+
+/home/shesh/Desktop/project_no1/output
+
+
